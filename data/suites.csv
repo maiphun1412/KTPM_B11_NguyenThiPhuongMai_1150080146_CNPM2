@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"Đăng nhập với tài khoản hợp lệ","501","testLoginWithValidAccount","Smoke Suite","2026-12-01","passed","2026-12-01","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithValidAccount"
-"User locked không được login","462","testLoginWithLockedUser","Smoke Suite","2026-12-01","passed","2026-12-01","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithLockedUser"
-"Đăng nhập với mật khẩu không đúng","643","testLoginWithInvalidPassword","Smoke Suite","2026-12-01","passed","2026-12-01","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithInvalidPassword"
+"Đăng nhập với tài khoản hợp lệ","269","testLoginWithValidAccount","Smoke Suite","2026-12-03","passed","2026-12-03","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithValidAccount"
+"User locked không được login","372","testLoginWithLockedUser","Smoke Suite","2026-12-03","passed","2026-12-03","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithLockedUser"
+"Đăng nhập với mật khẩu không đúng","701","testLoginWithInvalidPassword","Smoke Suite","2026-12-03","passed","2026-12-03","framework.tests.LoginTest","Login Smoke Test","framework.tests.LoginTest","testLoginWithInvalidPassword"
